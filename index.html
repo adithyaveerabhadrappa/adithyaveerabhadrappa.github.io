@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adithya V — Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">AV<span class="blink">_</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-bg-text">ADITHYA</div>
+    <div class="hero-content">
+      <div class="hero-tag"><span class="dot"></span> Available for opportunities</div>
+      <h1 class="hero-name">
+        <span class="line-reveal" style="--d:0.1s">Adithya</span>
+        <span class="line-reveal italic" style="--d:0.25s">V</span>
+      </h1>
+      <p class="hero-title line-reveal" style="--d:0.4s">Software Developer</p>
+      <p class="hero-bio line-reveal" style="--d:0.55s">
+        Aspiring IT graduate with strong foundational knowledge in web technologies, data visualization, and modern software practices. Experienced in applying analytical skills to real-world problem-solving through collaborative academic and project-based work. Focused on contributing effectively within dynamic environments while continuously expanding technical and domain expertise.
+      </p>
+      <div class="hero-ctas line-reveal" style="--d:0.7s">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Let's Connect</a>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <div class="meta-item"><span class="meta-label">Location</span><span>Bengaluru, India</span></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <div class="section-label">02 / Skills</div>
+    <h2 class="section-title">What I <em>work</em> with</h2>
+    <div class="skills-grid">
+      <div class="skill-card" data-delay="0">
+        <div class="skill-icon">{ }</div>
+        <h3>Languages</h3>
+        <ul>
+          <li>Java</li>
+          <li>Python</li>
+          <li>C, SQL</li>
+        </ul>
+      </div>
+      <div class="skill-card" data-delay="1">
+        <div class="skill-icon">&lt;/&gt;</div>
+        <h3>Web</h3>
+        <ul>
+          <li>HTML &amp; CSS</li>
+          <li>JavaScript</li>
+          <li>PHP</li>
+        </ul>
+      </div>
+      <div class="skill-card" data-delay="2">
+        <div class="skill-icon">⚙</div>
+        <h3>Tools</h3>
+        <ul>
+          <li>Git &amp; GitHub</li>
+          <li>Power BI</li>
+          <li>VS Code</li>
+          <li>GitHub Desktop</li>
+        </ul>
+      </div>
+      <div class="skill-card" data-delay="3">
+        <div class="skill-icon">∑</div>
+        <h3>Concepts</h3>
+        <ul>
+          <li>Data Structures &amp; Algorithms</li>
+          <li>Responsive Design</li>
+          <li>Dynamic Websites</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section exp-section" id="experience">
+    <div class="section-label">03 / Experience</div>
+    <h2 class="section-title">Where I've <em>been</em></h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="company">TEKKYBENCH TECHNOLOGIES BENGALURU</span>
+            <span class="duration">1 Month</span>
+          </div>
+          <h3 class="timeline-role">Web Development Intern</h3>
+          <ul class="timeline-duties">
+            <li>Developed and maintained responsive web pages using HTML, CSS, JavaScript, and PHP.</li>
+            <li>Contributed to building dynamic website components and improved the user interface for better usability.</li>
+            <li>Collaborated with the team to ensure cross-browser compatibility and clean code structure.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education sub-section -->
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-year">2023–Present</div>
+        <h4>CMR University</h4>
+        <p>Master of Computer Application</p>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2020–2023</div>
+        <h4>Kuvempu University</h4>
+        <p>Bachelor of Computer Application</p>
+        <span class="edu-badge">GPA: 7.69</span>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">Pre-University</div>
+        <h4>Government PU College</h4>
+        <p>PRE-UNIVERSITY COURSE (PUC)</p>
+        <span class="edu-badge">61%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects-section" id="projects">
+    <div class="section-label">04 / Projects</div>
+    <h2 class="section-title">Things I've <em>built</em></h2>
+
+    <div class="projects-grid">
+      <div class="project-card featured">
+        <div class="project-number">01</div>
+        <div class="project-tag">Featured</div>
+        <h3>College Website Development</h3>
+        <p>A fully functional college website built with HTML, CSS, and JavaScript for the front end and PHP for backend. Features dynamic modules for department profiles, faculty information, and student details.</p>
+        <ul class="project-highlights">
+          <li>Built dynamic modules to manage department profiles, faculty information, and student details.</li>
+          <li>Implemented secure data handling and structured navigation to improve information accessibility.</li>
+          <li>Integrated role-based access for admins, faculty, and students to manage content.</li>
+        </ul>
+        <div class="project-tech">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-label">05 / Contact</div>
+    <h2 class="section-title">Let's <em>talk</em></h2>
+    <p class="contact-sub">I'm open to new opportunities, collaborations, or just a good conversation about tech.</p>
+
+    <div class="contact-grid">
+      <a href="tel:+91XXXXXX9181" class="contact-card">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="contact-type">Phone</div>
+          <div class="contact-value">+91 XXXXXX 9181</div>
+        </div>
+      </a>
+      <a href="mailto:adithyasvapa04@gmail.com" class="contact-card">
+        <div class="contact-icon">✉</div>
+        <div>
+          <div class="contact-type">Email</div>
+          <div class="contact-value">adithyasvapa04@gmail.com</div>
+        </div>
+      </a>
+      <a href="https://linkedin.com/in/adithya-v-7b0b87310" target="_blank" class="contact-card">
+        <div class="contact-icon">in</div>
+        <div>
+          <div class="contact-type">LinkedIn</div>
+          <div class="contact-value">adithya-v-7b0b87310</div>
+        </div>
+      </a>
+      <div class="contact-card no-link">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-type">Location</div>
+          <div class="contact-value">Bengaluru, India</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-left">Adithya V © 2026</div>
+    <div class="footer-center">Designed &amp; Developed with ♥</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
